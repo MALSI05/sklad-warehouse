@@ -1,0 +1,14 @@
+{
+  "name": "warehouse-system",
+  "version": "1.0.0",
+  "description": "Система управления складом (SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Атымтаев Ислам Жасуланович",
+  "license": "MIT"
+}
